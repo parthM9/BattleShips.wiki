@@ -1,14 +1,14 @@
-# Intro
+## Intro
 ![Intro](http://i67.tinypic.com/j64nwl.png)
 
-# Mainmenu
+## Main Menu
 ![Mainmenu](http://i64.tinypic.com/jkd44w.png)
 
-# Options
+## Options
 ![Options](http://i63.tinypic.com/el9ukw.png)
 
-# InGame
+## In Game
 ![GamePlay](http://i66.tinypic.com/j79nbb.png)
 
-# Highscores
+## High Scores
 ![HighScores](http://i67.tinypic.com/5ofp6r.png)
