@@ -14,7 +14,6 @@
 - "Hit"
 - "Miss"
 - "Win"
-- "Lost"
 - Sea sound
 
 
