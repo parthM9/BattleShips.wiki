@@ -1,6 +1,8 @@
 # Team 2
 These are the members who are working on this project
 
+## Game title: Battleship
+
 ## Team Member:
 <html>
 <table>
