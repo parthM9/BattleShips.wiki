@@ -10,11 +10,11 @@
 - A picture of a destroyer
 
 ## Sound:
-- "Shooting" sound
-- "Hit" sound
-- "Miss" sound
-- "Victory" sound
-- "Lost" sound
+- "Fire"
+- "Hit"
+- "Miss"
+- "Win"
+- "Lost"
 
 
 
