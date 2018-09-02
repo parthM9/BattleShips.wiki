@@ -1,4 +1,4 @@
-Coding Standard for Battleship
+## Coding Standard for Battleship
 * Camel Case
 * Pascal Case
 
