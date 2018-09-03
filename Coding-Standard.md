@@ -3,7 +3,8 @@
 * Pascal Case
 
 ## Camel Case
-The practice of writing where compound words or phrases are joined without space and the first letter character of all words is uppercase except the first word. For Example, "camelCase", "fireMissle", "perfectShot" are all example for Camel Case. 
+The practice of writing where compound words or phrases are joined without space and the first letter character of all words is uppercase except the first word. 
+E.g. "camelCase", "fireMissle", "perfectShot" 
 
 Identifier Types:
 * Local Variable
