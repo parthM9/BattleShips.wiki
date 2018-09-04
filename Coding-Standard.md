@@ -19,18 +19,22 @@ Identifier Type:
 * Method
 
 # Layout Convention
+
 1. Use TAB for indentation. DO NOT use space
 2. Comment should be in same level of indentation.
 
 Good:
+
 // Comment
 String displayMessage = "Hello ";
 
 Not Good:
+
 // Comment
      String displayMessage = "Hello "; 
 
 3. Curly Brace should be in same level of indentation. 
+
 if(...)
 {
    //Comment
