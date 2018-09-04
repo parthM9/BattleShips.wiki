@@ -1,4 +1,6 @@
 # Naming Convention
+***
+
 ## Camel Case
 The practice of writing where compound words or phrases are joined without space and the first letter character of all words is uppercase except the first word. 
 
@@ -16,3 +18,12 @@ E.g. "PascalCase", "FireMissle", "PerfectShot"
 Identifier Type:
 * Class
 * Method
+
+## Avoid
+* Avoid using abbreviations when naming. Name such as ID, XML, HTTP and so forth are exceptional.
+E.g. use "userGroup;" instead of "usrGroup". "StudentID" is exceptional.
+* Avoid capitalise every character for constant and readonly variable.
+E.g. use "public static const string ItemType;" instead of "ITEMTYPE".
+* Avoid underscore in identifier. Private static variable are exceptional.
+E.g. use "TimeLeft" instead of "Time_left". "private DateTime _registrationDate;" is exceptional. 
+  
