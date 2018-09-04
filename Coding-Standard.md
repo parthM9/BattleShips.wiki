@@ -26,19 +26,25 @@ Identifier Type:
 Good:
 
 // Comment
+
 String displayMessage = "Hello ";
 
 Not Good:
 
 // Comment
+
      String displayMessage = "Hello "; 
 
 3. Curly Brace should be in same level of indentation. 
 
 if(...)
+
 {
+
    //Comment
+
    .....
+
 }
 
 ## Avoid
