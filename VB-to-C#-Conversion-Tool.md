@@ -1,1 +1,0 @@
-This project will use 'Visual Studio Code Converter C# to/from VB.NET' extension for converting VB to C#
