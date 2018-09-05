@@ -22,29 +22,7 @@ Identifier Type:
 
 1. Use TAB for indentation. DO NOT use space
 2. Comment should be in same level of indentation.
-
-Good:
-`
-// Comment
-String displayMessage = "Hello ";`
-
-Not Good:
-
-// Comment
-
-     String displayMessage = "Hello "; 
-
 3. Curly Brace should be in same level of indentation. 
-
-if(...)
-
-{
-
-   //Comment
-
-   .....
-
-}
 
 ## Avoid
 * Avoid using abbreviations when naming. Name such as ID, XML, HTTP and so forth are exceptional.
