@@ -17,6 +17,9 @@ E.g. "PascalCase", "FireMissle", "PerfectShot"
 Identifier Type:
 * Class
 * Method
+* Namespace
+* Source File
+
 
 # Layout Convention
 
