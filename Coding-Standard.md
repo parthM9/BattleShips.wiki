@@ -24,10 +24,9 @@ Identifier Type:
 2. Comment should be in same level of indentation.
 
 Good:
-
+`
 // Comment
-
-String displayMessage = "Hello ";
+String displayMessage = "Hello ";`
 
 Not Good:
 
