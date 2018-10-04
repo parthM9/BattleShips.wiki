@@ -16,3 +16,6 @@
 * Name_Width
 * Scores_Left
 
+# The Following codes are missing swingame namespace
+* GameLogic.vb
+* UtilityFunctions.vb
