@@ -3,7 +3,7 @@ These are the members who are working on this project
 
 ## Game title: Battleship
 
-## Team Member:
+## Team Members:
 <html>
 <table>
 <tr><td>Parth Jasmin Madhani (101901858)</tr></td>
